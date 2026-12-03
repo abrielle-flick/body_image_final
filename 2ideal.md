@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: post
 title: Fit Appearance Ideal
 image: assets/images/lift.jpeg
 nav-menu: true
