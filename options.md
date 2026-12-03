@@ -2,7 +2,7 @@
 title: Options not References (not Benefits)
 layout: landing
 description: null
-image: null
+image: assets/images/bench.webp
 nav-menu: true
 ---
 
