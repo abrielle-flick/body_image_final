@@ -4,7 +4,6 @@ layout: landing
 description: null
 image: null
 nav-menu: true
-show_tile: false
 ---
 
 <!-- Main -->
