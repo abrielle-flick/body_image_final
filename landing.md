@@ -1,7 +1,7 @@
 ---
 title: Landing
 layout: landing
-description: 'Lorem ipsum dolor sit amet nullam consequa<br />sed veroeros. tempus adipiscing nulla.'
+description: 'Benefits of exercise for women'
 image: assets/images/lift.jpeg
 nav-menu: true
 ---
