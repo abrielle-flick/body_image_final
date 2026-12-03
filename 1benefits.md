@@ -40,7 +40,10 @@ nav-menu: true
 				<header class="major">
 					<h3>Mental Health</h3>
 				</header>
-				<p>Nullam et orci eu lorem consequat tincidunt vivamus et sagittis magna sed nunc rhoncus condimentum sem. In efficitur ligula tate urna. Maecenas massa sed magna lacinia magna pellentesque lorem ipsum dolor. Nullam et orci eu lorem consequat tincidunt. Vivamus et sagittis tempus.</p>
+				<p>Growth, accomplishment, competence, positive self-regard, enjoyment, positive self-perceptions and expectancy of positive outcomes (Hall, F. C., and Noonan, R. J. 2023)
+Treatment of mental health disorders like anxiety and depression (Knowlton, M. and Newland, B. L. 2024)
+Mental focus and emotional resilience in women who participate in long-term strength training (Marrella, G. 2023)
+</p>
 				<ul class="actions">
 					<li><a href="generic.html" class="button">Learn more</a></li>
 				</ul>
@@ -53,7 +56,10 @@ nav-menu: true
 				<header class="major">
 					<h3>Identity and Empowerment</h3>
 				</header>
-				<p>Nullam et orci eu lorem consequat tincidunt vivamus et sagittis magna sed nunc rhoncus condimentum sem. In efficitur ligula tate urna. Maecenas massa sed magna lacinia magna pellentesque lorem ipsum dolor. Nullam et orci eu lorem consequat tincidunt. Vivamus et sagittis tempus.</p>
+				<p>Feeling strong, confident, and proud (Knowlton, M. and Newland, B. L. 2024)
+Identity as an athlete/woman (Knowlton, M. and Newland, B. L. 2024)
+Defying gendered social norms (Knowlton, M. and Newland, B. L. 2024)
+</p>
 				<ul class="actions">
 					<li><a href="generic.html" class="button">Learn more</a></li>
 				</ul>
