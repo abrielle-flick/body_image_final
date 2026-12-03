@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Body Image
+title: Fit Appearance Ideal
 image: assets/images/lift.jpeg
 nav-menu: true
 ---
