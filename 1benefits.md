@@ -21,4 +21,4 @@ nav-menu: true
 
 <!-- Four -->
 <h2 id="four">Social Connection</h2>
-<p>Studies have shown that exercise benefits women in many ways, contributing to not only physical health, but also mental and emotional wellbeing.</p>
+<p>Strength training also provides women with an opportunity to connect with and encourage each other. Women in the aforementioned study described experiences of encouragement and support from other women in the gym. In addition to greater motivation, they also described feeling more comfortable training with other women. These experiences were associated with a greater sense of community and belonging (Knowlton, M. and Newland, B. L. 2024).</p>
