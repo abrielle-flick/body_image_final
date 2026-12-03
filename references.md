@@ -17,6 +17,8 @@ Cowley, E. S., Tinoco, A., and Schneider, J. (2026) You can call me monster thig
 
 Cunningham, M. L., et al. (2022) The ‘not-so-healthy’ appearance pursuit? Disentangling unique associations of female drive for toned muscularity with disordered eating and compulsive exercise. DOI: 10.1016/j.bodyim.2022.06.002
 
+Friedman, D. (2026). Want to Get Stronger Without the Male Gaze? There’s a Gym for That. The New York Times. https://www.nytimes.com/2026/10/22/well/move/women-only-gyms-fitness.html
+
 Gjestvang, C., et al. (2024) The Risk of Disordered Eating in Fitness Club Members—A Cross-Sectional Study. https://doi.org/10.3390/sports12120343
 
 Hall, F. C., and Noonan, R. J. (2023) A qualitative study of how and why gym-based resistance training may benefit women's mental health and wellbeing. DOI: 10.1016/j.peh.2023.100254
