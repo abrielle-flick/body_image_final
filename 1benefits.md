@@ -1,13 +1,12 @@
 ---
-title: Benefits
+title: Why Strength Train?
 layout: post
 description: 'Benefits of exercise for women'
 image: assets/images/plate.jpg
 nav-menu: true
 ---
 
-<!-- Content -->
-<h1 id="content">Overview</h1>
+
 <p>Studies have shown that exercise benefits women in many ways, contributing to not only physical health, but also mental and emotional wellbeing.</p>
 
 <!-- One -->
@@ -16,9 +15,9 @@ nav-menu: true
 
 <!-- Two -->
 <h2 id="two">Mental Health</h2>
-<p>Growth, accomplishment, competence, positive self-regard, enjoyment, positive self-perceptions and expectancy of positive outcomes (Hall, F. C., and Noonan, R. J. 2023)
-Treatment of mental health disorders like anxiety and depression (Knowlton, M. and Newland, B. L. 2024)
-Mental focus and emotional resilience in women who participate in long-term strength training (Marrella, G. 2023)</p>
+<p>Several studies have suggested that resistance training is associated with mental health benefits. One study in England found that resistance training was associated with improvements in self-acceptance, personal growth, flow state, social affiliation, and autonomy. These themes were cited as influential in experiencing more positive self-perceptions (Hall, F. C., and Noonan, R. J. 2023).
+  Another study examined the association between maintaining long-term strength training programs and women's psychological and emotional health. This study cited emotional resilience as an important theme associated with long-term strength training, suggesting that working out at the gym may help women with regulating negative emotions and may produce positive emotions (Marrella, G. 2023).
+</p>
 
 <!-- Three -->
 <h2 id="three">Identity and Empowerment</h2>
