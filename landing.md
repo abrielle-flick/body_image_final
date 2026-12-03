@@ -2,7 +2,7 @@
 title: References (not Benefits)
 layout: landing
 description: 'Benefits of exercise for women'
-image: assets/images/lift.jpeg
+image: null
 nav-menu: true
 ---
 
