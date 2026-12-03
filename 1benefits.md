@@ -1,6 +1,6 @@
 ---
 title: Benefits
-layout: landing
+layout: post
 description: 'Benefits of exercise for women'
 image: assets/images/plate.jpg
 nav-menu: true
