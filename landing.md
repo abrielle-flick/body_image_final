@@ -1,5 +1,5 @@
 ---
-title: Landing
+title: Benefits
 layout: landing
 description: 'Benefits of exercise for women'
 image: assets/images/lift.jpeg
