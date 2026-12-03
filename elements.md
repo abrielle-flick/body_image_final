@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Elements
+title: Body Image
 image: assets/images/pic01.jpg
 nav-menu: true
 ---
