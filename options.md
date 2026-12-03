@@ -1,6 +1,6 @@
 ---
 title: Options
-layout: landing
+layout: post
 description: null
 image: assets/images/bench.webp
 nav-menu: true
