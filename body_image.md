@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Body Image
-image: assets/images/pic01.jpg
+image: assets/images/lift.jpeg
 nav-menu: true
 ---
 
