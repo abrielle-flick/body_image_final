@@ -1,7 +1,7 @@
 ---
 title: Barriers
 layout: landing
-description: '2 Benefits of exercise for women'
+description: 'Benefits of exercise for women'
 image: assets/images/lift.jpeg
 nav-menu: true
 ---
