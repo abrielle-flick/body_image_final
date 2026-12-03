@@ -2,7 +2,7 @@
 title: Benefits
 layout: landing
 description: 'Benefits of exercise for women'
-image: assets/images/squat.webp
+image: assets/images/plate.jpg
 nav-menu: true
 ---
 
@@ -23,7 +23,7 @@ nav-menu: true
 <section id="two" class="spotlights">
 	<section>
 		<a href="generic.html" class="image">
-			<img src="{% link assets/images/squat.webp %}" alt="" data-position="center center" />
+			<img src="{% link assets/images/plate.jpg %}" alt="" data-position="center center" />
 		</a>
 		<div class="content">
 			<div class="inner">
