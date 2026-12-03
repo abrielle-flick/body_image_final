@@ -2,7 +2,7 @@
 layout: post
 title: Inclusion
 description: Lorem ipsum dolor est
-image: assets/images/pic11.jpg
+image: assets/images/lunge.avif
 nav-menu: true
 ---
 
