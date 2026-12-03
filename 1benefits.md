@@ -7,7 +7,7 @@ nav-menu: true
 ---
 
 <!-- Content -->
-<h2 id="content">Overview</h2>
+<h1 id="content">Overview</h1>
 <p>Studies have shown that exercise benefits women in many ways, contributing to not only physical health, but also mental and emotional wellbeing.</p>
 
 <!-- One -->
