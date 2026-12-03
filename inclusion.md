@@ -6,9 +6,12 @@ image: assets/images/lunge.avif
 nav-menu: true
 ---
 
-Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fergiat. Pellentesque in mi eu massa lacinia malesuada et a elit. Donec urna ex, lacinia in purus ac, pretium pulvinar mauris. Curabitur sapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit.
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dapibus rutrum facilisis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam tristique libero eu nibh porttitor fermentum. Nullam venenatis erat id vehicula viverra. Nunc ultrices eros ut ultricies condimentum. Mauris risus lacus, blandit sit amet venenatis non, bibendum vitae dolor. Nunc lorem mauris, fringilla in aliquam at, euismod in lectus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In non lorem sit amet elit placerat maximus. Pellentesque aliquam maximus risus, vel sed vehicula.
-
-Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis. Praesent rutrum sem diam, vitae egestas enim auctor sit amet. Pellentesque leo mauris, consectetur id ipsum sit amet, fersapien risus, commodo eget turpis at, elementum convallis elit. Pellentesque enim turpis, hendrerit tristique lorem ipsum dolor.
-
+Need for more inclusive gym spaces
+Women show resistance towards gendered and appearance ideals (Cowley, E. S. & Schneider, J. 2025)
+Some women felt empowerment through skill acquisition, breaking gender norms, and exercising in supportive environments (Cowley, E. S. & Schneider, J. 2025)
+Appearance ideals and sociocultural pressures in and out of the fitness industry (Cowley, E. S., Tinoco, A., and Schneider, J. 2026)
+Need for more advertisement of the benefits of resistance training for women (Hall, F. C., and Noonan, R. J. 2023)
+Seeing other women participating in the gym/resistance training helps challenge gender stereotypes, normalize the behavior, and lower concerns about social judgement (Knowlton, M. and Newland, B. L. 2024)
+Need to reduce stigma against women in resistance training/the gym (Knowlton, M. and Newland, B. L. 2024)
+Marketing changes to focus on challenging negative stereotypes and endorsing psychosocial opportunities and benefits of resistance training (Knowlton, M. and Newland, B. L. 2024)
+Gyms should be more welcoming to women and reduce gender-focused criticism (Vasudevan, A. and Ford, E. 2021)
