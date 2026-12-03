@@ -6,8 +6,9 @@ image: assets/images/squat.webp
 nav-menu: true
 ---
 
-Gender social norms and evaluation from others (Knowlton, M. and Newland, B. L. 2024)
-Gender-based stigmas, discouragement, and negative comments (Vasudevan, A. and Ford, E. 2021)
+Women face countless barriers on their fitness journeys, but this is especially true in gym environments. Because strength training is traditionally considered a masculine activity, women face constant internal and external pressures due to gendered social norms and traditional ideas of masculinity and femininity (Knowlton, M. and Newland, B. L. 2024). Women are subjected to this stigma through negative comments that discourage their participation in these activities (Vasudevan, A. and Ford, E. 2021).
+
+As a result of the exclusion of women from the strength training community, many women may struggle to get started in the gym or may fail to adhere to a workout plan due to a lack of experience, knowledge
 Boredom, poor knowledge of strength training, poor gym accessibility, lack of supervision or routine, and difficulty in balancing work and family life (Vasudevan, A. and Ford, E. 2021)
 Women feel judged for appearance and performance, causing women to feel inadequate (Cowley, E. S. & Schneider, J. 2025)
 Women have to fight for space and to be taken seriously in the gym (Cowley, E. S. & Schneider, J. 2025)
