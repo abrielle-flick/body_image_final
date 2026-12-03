@@ -28,9 +28,6 @@ nav-menu: true
 					<h3>Physical Health</h3>
 				</header>
 				<p>Nullam et orci eu lorem consequat tincidunt vivamus et sagittis magna sed nunc rhoncus condimentum sem. In efficitur ligula tate urna. Maecenas massa sed magna lacinia magna pellentesque lorem ipsum dolor. Nullam et orci eu lorem consequat tincidunt. Vivamus et sagittis tempus.</p>
-				<ul class="actions">
-					<li><a href="generic.html" class="button">Learn more</a></li>
-				</ul>
 			</div>
 		</div>
 	</section>
@@ -44,9 +41,6 @@ nav-menu: true
 Treatment of mental health disorders like anxiety and depression (Knowlton, M. and Newland, B. L. 2024)
 Mental focus and emotional resilience in women who participate in long-term strength training (Marrella, G. 2023)
 </p>
-				<ul class="actions">
-					<li><a href="generic.html" class="button">Learn more</a></li>
-				</ul>
 			</div>
 		</div>
 	</section>
@@ -60,9 +54,6 @@ Mental focus and emotional resilience in women who participate in long-term stre
 Identity as an athlete/woman (Knowlton, M. and Newland, B. L. 2024)
 Defying gendered social norms (Knowlton, M. and Newland, B. L. 2024)
 </p>
-				<ul class="actions">
-					<li><a href="generic.html" class="button">Learn more</a></li>
-				</ul>
 			</div>
 		</div>
 	</section>
