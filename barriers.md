@@ -1,5 +1,5 @@
 ---
-title: Barriers
+title: Benefits (not Barriers)
 layout: landing
 description: 'Barriers women face in the fitness community'
 image: assets/images/lift.jpeg
