@@ -2,7 +2,7 @@
 layout: post
 title: other
 description: Lorem ipsum dolor est
-image: assets/images/pic11.jpg
+image: assets/images/push.jpg
 nav-menu: true
 ---
 
