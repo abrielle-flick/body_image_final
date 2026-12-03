@@ -1,5 +1,5 @@
 ---
-layout: allposts
+layout: post
 title: References
 landing-title: 'All posts'
 nav-menu: true
