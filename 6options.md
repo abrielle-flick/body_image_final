@@ -1,5 +1,5 @@
 ---
-title: Options
+title: Solutions
 layout: post
 description: null
 image: assets/images/bench.webp
