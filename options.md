@@ -1,5 +1,5 @@
 ---
-title: Options not References (not Benefits)
+title: Options
 layout: landing
 description: null
 image: assets/images/bench.webp
@@ -15,7 +15,7 @@ nav-menu: true
 		<header class="major">
 			<h2>Overview</h2>
 		</header>
-		<p>Studies have shown that exercise benefits women in many ways, contributing to not only physical health, but also mental and emotional wellbeing.</p>
+		<p>options</p>
 	</div>
 </section>
 
