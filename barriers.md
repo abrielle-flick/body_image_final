@@ -2,7 +2,7 @@
 layout: post
 title: Barriers (not References)
 description: 'Barriers women face in the fitness community'
-image: assets/images/pic11.jpg
+image: assets/images/squat.webp
 nav-menu: true
 ---
 
