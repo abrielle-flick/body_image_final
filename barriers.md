@@ -1,7 +1,7 @@
 ---
 title: Benefits (not Barriers)
 layout: landing
-description: 'Barriers women face in the fitness community'
+description: 'Benefits of exercise for women'
 image: assets/images/lift.jpeg
 nav-menu: true
 ---
