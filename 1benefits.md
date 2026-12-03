@@ -21,9 +21,7 @@ nav-menu: true
 
 <!-- Three -->
 <h2 id="three">Identity and Empowerment</h2>
-<p>Feeling strong, confident, and proud (Knowlton, M. and Newland, B. L. 2024)
-Identity as an athlete/woman (Knowlton, M. and Newland, B. L. 2024)
-Defying gendered social norms (Knowlton, M. and Newland, B. L. 2024)</p>
+<p>Strength training may also empower women and positively contribute to personal identity. According to one study, strength training can be associated with feelings of strength, confidence, and pride. This study concluded that participants viewed weightlifting as an important part of their athletic identities and gender identities, allowing women to defy gendered social norms through their athletic abilities (Knowlton, M. and Newland, B. L. 2024).</p>
 
 <!-- Four -->
 <h2 id="four">Social Connection</h2>
