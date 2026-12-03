@@ -2,7 +2,7 @@
 title: Benefits
 layout: landing
 description: 'Benefits of exercise for women'
-image: assets/images/lift.jpeg
+image: assets/images/squat.webp
 nav-menu: true
 ---
 
