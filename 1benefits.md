@@ -7,11 +7,7 @@ nav-menu: true
 ---
 
 
-<p>Studies have shown that exercise benefits women in many ways, contributing to not only physical health, but also mental and emotional wellbeing.</p>
-
-<!-- One -->
-<h2 id="one">Physical Health</h2>
-<p>Studies have shown that exercise benefits women in many ways, contributing to not only physical health, but also mental and emotional wellbeing.</p>
+<p>Strength training has many known physical benefits and can be especially beneficial for women as they age and begin to lose muscle. Studies have shown that exercise benefits women in many ways, contributing to not only their physical health, but also their mental and emotional wellbeing.</p>
 
 <!-- Two -->
 <h2 id="two">Mental Health</h2>
