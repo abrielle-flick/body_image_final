@@ -1,7 +1,7 @@
 ---
 layout: post
-title: other
-description: Appearance-Based Social Comparison
+title: Appearance-Based Social Comparison
+description: 
 image: assets/images/push.jpg
 nav-menu: true
 ---
