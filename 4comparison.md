@@ -1,7 +1,7 @@
 ---
 layout: post
 title: other
-description: Lorem ipsum dolor est
+description: Appearance-Based Social Comparison
 image: assets/images/push.jpg
 nav-menu: true
 ---
