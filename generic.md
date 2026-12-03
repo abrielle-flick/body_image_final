@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Barriers (not References)
-description: Lorem ipsum dolor est
+description: 'Barriers women face in the fitness community'
 image: assets/images/pic11.jpg
 nav-menu: true
 ---
