@@ -6,12 +6,12 @@ image: assets/images/bench.webp
 nav-menu: true
 ---
 
-Existing options for women facing barriers to fitness
-Fitspiration
-May help some women by reducing stigma against women in resistance training Hall, F. C., and Noonan, R. J. 2023)
-May increase barriers to the gym, especially for women who do not already go, due to body/appearance ideals (Hall, F. C., and Noonan, R. J. 2023)
-Women-only gyms as a solution?
-NYT article: “Want to Get Stronger Without the Male Gaze? There’s a Gym for That.” https://www.nytimes.com/2026/10/22/well/move/women-only-gyms-fitness.html
-All-woman gyms were popular in the 1990s and early 2000s but popularity declined by the 2010s
-Some facilities allow women to bring their kids and babies, with playrooms for kids
-Less self-conscious, no need to censor themselves to avoid unwanted attention
+<!-- One -->
+<h2 id="one">Fitspiration</h2>
+<p>Fitspiration maintains a complicated relationship with women's body image. On one hand, women's online strength training content could serve an important role in fighting for women to be more welcomed into the fitness community. Exposing people to women in the gym by spreading such content likely counters the stigma against women in resistance training (Hall, F. C., and Noonan, R. J. 2023).</p>
+
+<p>On the other hand, Fitspiration also has the potential to reinforce unrealistic appearance ideals and make women less likely to start working out if they do not already go to the gym (Hall, F. C., and Noonan, R. J. 2023). Although an online presence could have a positive influence by encouraging some women to go to the gym, it is clear that multiple approaches are needed to address women's exclusion from gym spaces.</p>
+
+<!-- Two -->
+<h2 id="two">Women-Only Gyms</h2>
+<p>One possible approach is the idea of women-only gyms. These facilities have fluctuated in popularity over the past several decades. It is possible that having exclusive spaces for women to work out may increase their likelihood of going to the gym and engaging in resistance training. Many women reported to the New York Times that they feel less self-conscious and do not feel as though they need to cover up to avoid capturing wandering eyes. (Friedman, D. 2026). These facilities could be incredibly helpful in encouraging women to get active and try strength training.</p>
