@@ -7,6 +7,8 @@ nav-menu: true
 ---
 
 
+<!-- One -->
+<h2 id="one">Physical Health</h2>
 <p>Strength training has many known physical benefits for both men and women. Being physically active can help women live longer, and resistance training in particular can be beneficial for women as they age. Lifting weights contributes to maintaining muscle and bone mass as they age, helping them stay strong and healthy even throughout hormonal changegs due to menopause. As women experience a drop in estrogen later in life, strength and bone density become increasingly important. Strength training has proven to be beneficial for improving bone density in postmenopausal women and women with osteopenia and osteoporosis (Broderick 2025). Resistance training contributes to not only women's physical health, but also their mental and emotional wellbeing.</p>
 
 <!-- Two -->
