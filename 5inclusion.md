@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Inclusion
-description: 
+title: Inclusion in the Fitness Industry
+description: How can we work towards a more inclusive gym culture?
 image: assets/images/lunge.avif
 nav-menu: true
 ---
