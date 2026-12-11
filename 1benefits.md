@@ -5,7 +5,6 @@ description: 'Benefits of resistance training for women'
 image: assets/images/plate.jpg
 nav-menu: true
 ---
-Image: https://www.goodrx.com/well-being/movement-exercise/benefits-strength-training-women?srsltid=AY6E963Wwocj94DJi-HKn4d7apSImrkZDaVv4_JtzmAQmIAzvW8Xe8_T
 
 <!-- One -->
 <h2 id="one">Physical Health</h2>
