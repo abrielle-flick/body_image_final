@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Appearance-Based Social Comparison
-description: 
+title: Social Comparison
+description: The dangers of appearance-based social comparison in the gym
 image: assets/images/push.jpg
 nav-menu: true
 ---
