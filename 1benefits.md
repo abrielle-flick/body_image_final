@@ -1,7 +1,7 @@
 ---
 title: Why Strength Train?
 layout: post
-description: 'Benefits of exercise for women'
+description: 'Benefits of resistance training for women'
 image: assets/images/plate.jpg
 nav-menu: true
 ---
