@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Fit Appearance Ideal
+description: "The fitness industry's promotion of an unrealistic athletic appearance ideal"
 image: assets/images/lift.jpeg
 nav-menu: true
 ---
