@@ -1,7 +1,7 @@
 ---
 title: Solutions
 layout: post
-description: null
+description: Options for women who want to get involved in strength training
 image: assets/images/bench.webp
 nav-menu: true
 ---
