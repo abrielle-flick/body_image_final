@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Barriers to the Fitness Community
-description: 'What prevents women's participation in gym spaces?'
+description: "What prevents women's participation in gym spaces?"
 image: assets/images/squat.webp
 nav-menu: true
 ---
