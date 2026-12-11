@@ -9,6 +9,8 @@ author: null
 show_tile: false
 ---
 
+Broderick, M. G. (2025) What women need to know about strength training. https://www.uchealth.org/today/what-women-need-to-know-about-strength-training/
+
 Carter, J. J. and Vartanian, L. R. (2022) Self-concept clarity and appearance-based social comparison to idealized bodies. DOI: 10.1016/j.bodyim.2021.12.001
 
 Cowley, E. S. and Schneider, J. (2025) “I sometimes feel like I can’t win!”: An exploratory mixed-methods study of women’s body image and experiences of exercising in gym settings. https://doi.org/10.1371/journal.pone.0316756
